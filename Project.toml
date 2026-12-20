@@ -1,0 +1,20 @@
+name = "DashAgGrid"
+uuid = "f28332ed-a677-4d79-9e3d-acdcd7358d80"
+authors = ["Plotly <chris@plot.ly> (dash-ag-grid)", "DashApp contributors"]
+version = "31.3.1"
+
+[deps]
+DashBase = "03207cf0-e2b3-4b91-9ca8-690cf0fb507e"
+
+[compat]
+DashBase = "1"
+julia = "1.6"
+
+[extras]
+Dash = "1b08a953-4be3-4667-9a23-3db579824955"
+HTTP = "cd3eb016-35fb-5094-929b-558a96fad6f3"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Dash", "HTTP", "JSON3", "Test"]
