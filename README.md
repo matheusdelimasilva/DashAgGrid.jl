@@ -41,7 +41,7 @@ run_server(app, "127.0.0.1", 8050)
 Same file: [`examples/basic.jl`](examples/basic.jl).
 
 Props with JavaScript behaviour (`getRowId`, `valueFormatter`, `cellRenderer`, ...) are strings, as in
-Python: `getRowId = "params.data.model"`, `(field = "price", valueFormatter = (function = "d3.format(',.0f')(params.value)",))`.
+Python: `getRowId = "params.data.model"`, `(field = "price", valueFormatter = Dict("function" => "d3.format(',.0f')(params.value)"))`.
 Use `dangerously_allow_code = true` for arbitrary JS expressions and
 `dashGridOptions = (rowModelType = "infinite",)` / `rowModelType = "infinite"` for server-side data.
 Enterprise features need `enableEnterpriseModules = true` and a `licenseKey`.
